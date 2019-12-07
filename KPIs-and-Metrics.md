@@ -19,7 +19,11 @@ Both heatmaps are based on the same Use Cases. The sample Use Cases are based on
 
 ## External Threat Heatmap
 The External Threat Heatmap illustrates real attacks, where the ones detected/defended are illustrated with a lighter color than attacks that needed Incident Response activity. This is helpful to show what areas of your infrastructure are seeing what kind of attacks.
-
+![External Threat Heatmap](https://github.com/d3sre/Use_Case_Applicability/blob/master/metrics/ExternalThreatHeatmap.PNG)
+![External Threat Heatmap Categories](https://github.com/d3sre/Use_Case_Applicability/blob/master/metrics/ExternalThreatHeatmap-categories.PNG)
 
 ## Internal Security Heatmap
-The Internal Security Heatmap reflects company security problems for configuration, process and product problems that need improvement. They don't include misconfigurations of the SOC to better illustrate what the SOC was externally triggered by.
+The Internal Security Heatmap reflects company security problems for configuration, process and product problems that need improvement. They don't include misconfigurations of the SOC to better illustrate what the SOC was externally triggered by. The included categories are "Unannounced administrative/user action", "Detection device/rule configuration error" and "Bad IOCs/rule pattern values".
+
+![Internal Security Heatmap](https://github.com/d3sre/Use_Case_Applicability/blob/master/metrics/InternalSecurityHeatmap.PNG)
+![Internal Security Heatmap Categories](https://github.com/d3sre/Use_Case_Applicability/blob/master/metrics/InternalSecurityHeatmap-categories.PNG)
