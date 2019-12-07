@@ -15,7 +15,7 @@ KPI | Explanation | Target Value
 
 # Heatmaps
 The heatmaps are supposed to illustrate trends and give a good broader view on what is going on in your infrastructure.
-Both heatmaps are based on the same Use Cases. The sample Use Cases are based on MITRE ATT&CK techniques, where the criticality of the Use Cases is based on the [MITRE ATT&CK tactics](https://attack.mitre.org/tactics/enterprise/), matched to the [Unified Cyber Kill Chain](https://www.csacademy.nl/images/scripties/2018/Paul-Pols---The-Unified-Kill-Chain.pdf). All of the attacks are mapped to the targeted environment, to better illustrate to managers what areas face what kind of problems. This can also illustrate progression of attackers.
+Both heatmaps are based on the same Use Cases. The sample Use Cases are based on MITRE ATT&CK techniques, where the criticality of the Use Cases is based on the [MITRE ATT&CK tactics](https://attack.mitre.org/tactics/enterprise/), ordered by the [Unified Cyber Kill Chain](https://www.csacademy.nl/images/scripties/2018/Paul-Pols---The-Unified-Kill-Chain.pdf). All of the attacks are mapped to the targeted environment, to better illustrate to managers what areas face what kind of problems. This can also illustrate progression of attackers.
 
 ## External Threat Heatmap
 The External Threat Heatmap illustrates real attacks, where the ones detected/defended are illustrated with a lighter color than attacks that needed Incident Response activity. This is helpful to show what areas of your infrastructure are seeing what kind of attacks.
