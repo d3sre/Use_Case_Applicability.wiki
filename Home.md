@@ -1,1 +1,1 @@
-Welcome to the Use_Case_Applicability wiki!
+This wiki shall host pages for questions asked, as well as KPI suggestions. 
